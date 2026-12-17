@@ -1,0 +1,12 @@
+{
+  "reverse_number": "Обратное число: 1221",
+  "palindrome": "Палиндром: true",
+  "difference": "Разность: 0",
+  "reversed_value": 1221,
+  "is_palindrome": true,
+  "difference_value": 0,
+  "palindrome_found": true,
+  "last_number": "1221",
+  "iterations_used": 0,
+  "steps": []
+}

@@ -1,0 +1,21 @@
+PASS 29: control 12345
+PASS 29: control 1221
+PASS 29: lower number bound
+PASS 29: upper number bound
+PASS 29: trailing zeros
+PASS 29: one iteration
+PASS 29: 24 iterations
+PASS 29: limit 1000, no overflow
+PASS 29: addition carry
+PASS 29: integer fields, reverse order
+PASS 29: negative number
+PASS 29: number above bound
+PASS 29: zero iterations
+PASS 29: iterations above bound
+PASS 29: missing number
+PASS 29: missing iterations
+PASS 29: string instead of number
+PASS 29: fractional iterations
+PASS 29: malformed JSON
+PASS 29: duplicate field
+20/20 passed

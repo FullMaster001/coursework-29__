@@ -1,0 +1,208 @@
+{
+  "status": "success",
+  "total_tests": 40,
+  "passed": 40,
+  "failed": 0,
+  "test_cases": [
+    {
+      "tc_id": 1,
+      "name": "DB handle active",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 2,
+      "name": "Users table accessible",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 3,
+      "name": "Logs table accessible",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 4,
+      "name": "Log write works",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 5,
+      "name": "Hash not empty",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 6,
+      "name": "Verify accepts valid",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 7,
+      "name": "Verify rejects invalid",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 8,
+      "name": "Hash uses unique salt",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 9,
+      "name": "Token unique",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 10,
+      "name": "Token prefix TK",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 11,
+      "name": "Math: count",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 12,
+      "name": "Math: mean",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 13,
+      "name": "Math: median",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 14,
+      "name": "Math: mode",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 15,
+      "name": "Math: variance defined",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 16,
+      "name": "Math: stddev",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 17,
+      "name": "Auth: role admin/owner",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 18,
+      "name": "Auth: user non-empty",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 19,
+      "name": "Config: TTL > 0",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 20,
+      "name": "Config: MAX_HISTORY > 0",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 21,
+      "name": "29: control 12345",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 22,
+      "name": "29: control 1221",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 23,
+      "name": "29: lower number bound",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 24,
+      "name": "29: upper number bound",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 25,
+      "name": "29: trailing zeros",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 26,
+      "name": "29: one iteration",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 27,
+      "name": "29: 24 iterations",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 28,
+      "name": "29: limit 1000, no overflow",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 29,
+      "name": "29: addition carry",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 30,
+      "name": "29: integer fields, reverse order",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 31,
+      "name": "29: negative number",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 32,
+      "name": "29: number above bound",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 33,
+      "name": "29: zero iterations",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 34,
+      "name": "29: iterations above bound",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 35,
+      "name": "29: missing number",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 36,
+      "name": "29: missing iterations",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 37,
+      "name": "29: string instead of number",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 38,
+      "name": "29: fractional iterations",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 39,
+      "name": "29: malformed JSON",
+      "status": "PASSED"
+    },
+    {
+      "tc_id": 40,
+      "name": "29: duplicate field",
+      "status": "PASSED"
+    }
+  ]
+}

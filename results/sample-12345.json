@@ -1,0 +1,20 @@
+{
+  "reverse_number": "Обратное число: 54321",
+  "palindrome": "Палиндром: false",
+  "difference": "Разность: -41976",
+  "reversed_value": 54321,
+  "is_palindrome": false,
+  "difference_value": -41976,
+  "palindrome_found": true,
+  "last_number": "66666",
+  "iterations_used": 1,
+  "steps": [
+    {
+      "iteration": 1,
+      "number": "12345",
+      "reversed": "54321",
+      "sum": "66666",
+      "palindrome": true
+    }
+  ]
+}
